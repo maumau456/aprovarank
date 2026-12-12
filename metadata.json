@@ -1,0 +1,8 @@
+{
+  "name": "APROVARANK",
+  "description": "Plataforma nacional que centraliza concursos públicos brasileiros, interpreta editais com inteligência artificial sob revisão humana, acompanha cargos e provas e apresenta classificações oficiais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
